@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 Марта, Мамуля! ❤️</title>
+    <!-- Подключаем файл со стилями -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Основной контейнер приложения -->
+    <div class="container">
+
+        <!-- Шапка с поздравлением -->
+        <header class="header">
+            <h1 class="main-title">С 8 Марта, Мамуля! 🌷</h1>
+            <p class="subtitle">Этот маленький сюрприз для тебя от Даши</p>
+        </header>
+
+        <!-- Блок с гифкой -->
+        <div class="gif-container">
+            <img src="2.gif" alt="Весенняя гифка" class="greeting-gif" id="mainGif">
+        </div>
+
+        <!-- Блок с тёплыми словами (появляется после клика) -->
+        <div class="message-box hidden" id="messageBox">
+            <p class="wish-text">
+                Мамочка, спасибо тебе за всё! Ты самая лучшая, добрая и красивая.
+                Пусть эта весна подарит тебе много улыбок, тепла и радости.
+                Я тебя очень сильно люблю! ❤️
+            </p>
+        </div>
+
+        <!-- Интерактивная игра "Собери букет" -->
+        <div class="game-section">
+            <h2 class="game-title">Собери для мамы весенний букет 🌸</h2>
+            <p class="game-subtitle">Нажимай на цветочки, чтобы добавить их в букет:</p>
+
+            <!-- Контейнер для цветов (кнопок) -->
+            <div class="flowers-container" id="flowersContainer">
+                <!-- Цветы будут создаваться скриптом -->
+            </div>
+
+            <!-- Контейнер для собранного букета -->
+            <div class="bouquet-container" id="bouquetContainer">
+                <p class="bouquet-placeholder" id="bouquetPlaceholder">✨ Здесь будет твой букет ✨</p>
+                <div class="bouquet-flowers" id="bouquetFlowers"></div>
+            </div>
+
+            <!-- Кнопка сброса игры -->
+            <button class="reset-button" id="resetGameBtn">Собрать новый букет</button>
+        </div>
+
+        <!-- Кнопка для показа поздравления (на телефоне может дублироваться, оставим основную) -->
+        <!-- Сама кнопка будет внизу, так как гифка кликабельна по заданию, но добавим кнопку для надежности -->
+         <button class="show-message-btn" id="showMessageBtn">💌 Нажми сюда, мамочка 💌</button>
+
+    </div>
+
+    <!-- Подключаем файл со скриптами -->
+    <script src="script.js"></script>
+</body>
+</html>

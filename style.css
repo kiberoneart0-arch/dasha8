@@ -1,0 +1,226 @@
+/* Подключаем красивый шрифт */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Pacifico&display=swap');
+
+/* Стили для всей страницы */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #fce4e4 0%, #ffe6f0 100%);
+    font-family: 'Montserrat', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border-radius: 50px 50px 30px 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1), 0 0 0 2px #fff inset;
+    padding: 30px 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+/* Шапка */
+.header {
+    margin-bottom: 20px;
+}
+
+.main-title {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5rem;
+    color: #b34180;
+    text-shadow: 3px 3px 0 #ffc0cb;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #8b5a7c;
+    font-weight: 400;
+    background-color: rgba(255, 255, 255, 0.5);
+    display: inline-block;
+    padding: 5px 20px;
+    border-radius: 50px;
+}
+
+/* Блок с Гифкой */
+.gif-container {
+    margin: 20px 0 25px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.gif-container:hover {
+    transform: scale(1.02);
+}
+
+.greeting-gif {
+    max-width: 100%;
+    max-height: 250px;
+    border-radius: 30px;
+    box-shadow: 0 15px 25px rgba(255, 105, 180, 0.3);
+    border: 5px solid white;
+}
+
+/* Сообщение с поздравлением (скрыто по умолчанию) */
+.message-box {
+    background-color: #fff0f5;
+    border-radius: 40px 40px 40px 10px;
+    padding: 25px;
+    margin: 20px 0 30px;
+    border-left: 10px solid #ff99cc;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.5s ease;
+}
+
+.message-box.hidden {
+    display: none;
+}
+
+.wish-text {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    color: #692c4f;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Кнопка для показа сообщения (дублер) */
+.show-message-btn {
+    background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+    border: none;
+    color: #5a2e3b;
+    font-size: 1.3rem;
+    font-weight: 600;
+    padding: 15px 30px;
+    border-radius: 60px;
+    cursor: pointer;
+    box-shadow: 0 8px 0 #b36b7a, 0 10px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.1s ease;
+    margin: 20px 0 10px;
+    border: 2px solid white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.show-message-btn:active {
+    transform: translateY(8px);
+    box-shadow: 0 0 0 #b36b7a, 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Секция игры */
+.game-section {
+    background-color: rgba(250, 235, 240, 0.7);
+    border-radius: 60px 60px 30px 30px;
+    padding: 25px 15px;
+    margin: 20px 0;
+    border: 2px dashed #ffa5c3;
+}
+
+.game-title {
+    font-size: 1.8rem;
+    color: #b34180;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.game-subtitle {
+    font-size: 1rem;
+    color: #a05a7c;
+    margin-bottom: 20px;
+}
+
+/* Сетка с цветами */
+.flowers-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.flower-item {
+    font-size: 3.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    filter: drop-shadow(2px 4px 6px #f194b4);
+    padding: 0;
+    line-height: 1;
+}
+
+.flower-item:hover {
+    transform: scale(1.3) rotate(5deg);
+    filter: drop-shadow(4px 6px 8px #ff6b9d);
+}
+
+.flower-item:disabled {
+    opacity: 0.3;
+    transform: scale(0.9);
+    cursor: not-allowed;
+    filter: grayscale(0.5);
+}
+
+/* Контейнер букета */
+.bouquet-container {
+    min-height: 120px;
+    background-color: #fff9fb;
+    border-radius: 100px 100px 50px 50px;
+    padding: 25px 15px;
+    margin-bottom: 20px;
+    border: 3px solid #ffc1cc;
+    box-shadow: inset 0 0 20px #ffe2eb;
+}
+
+.bouquet-placeholder {
+    font-size: 1.2rem;
+    color: #cc8aa5;
+    font-style: italic;
+}
+
+.bouquet-flowers {
+    font-size: 3rem;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    line-height: 1.2;
+}
+
+/* Кнопка сброса */
+.reset-button {
+    background-color: #c1e0c1;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 40px;
+    color: #2f5e3a;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #6f9e7a;
+    transition: all 0.1s ease;
+    border: 2px solid white;
+    margin-top: 10px;
+}
+
+.reset-button:active {
+    transform: translateY(5px);
+    box-shadow: 0 0 0 #6f9e7a;
+}
+
+/* Вспомогательные классы */
+.hidden {
+    display: none;
+}script.js
